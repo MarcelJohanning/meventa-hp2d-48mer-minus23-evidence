@@ -1,0 +1,215 @@
+# Run summary excerpt
+
+This is a reduced public excerpt from the private run log.
+It documents the validated -23 candidate and artifact export result without publishing the full internal runtime trace.
+
+486718:BEST HP2D RESULT {
+486719-  status: 'problem_candidate',
+486720-  kind: 'hp2d_result',
+486721-  candidateType: 'hp2d_candidate',
+486722-  valid: true,
+486723-  sequenceLength: 48,
+486724-  objective: 'minimize_energy',
+486725-  energy: -23,
+486726-  secondaryValue: 23,
+486727-  knownBestEnergy: null,
+486728-  gapToKnownBest: null,
+486729-  movesLength: 0,
+486730-  coordsLength: 48,
+486731-  improvedAtCycle: 899,
+486732-  improvedAtPointCount: 11274,
+486733-  provenance: {
+486734-    candidateId: 'cand_1782371765506_5eolwv',
+486735-    candidateKind: 'hp2d_candidate',
+486736-    candidateStatus: 'realized',
+486737-    proposalClass: 'local_open',
+486738-    openingType: 'local',
+486739-    sourcePointId: 'cand_1782371075362_wz0eh5',
+486740-    sourceType: 'direct',
+486741-    strongestScaleType: 'large',
+486742-    primitiveScaleType: 'large',
+486743-    acceptedAtCycle: 899,
+486744-    operatorFamily: null,
+486745-    hasProblemCandidate: true,
+486746-    hasCandidateState: true,
+486747-    pairMeta: null
+486748-  }
+486749-}
+486750-BEST HP2D FOLD ARTIFACT {
+486751-  exportStatus: 'ok',
+486752-  artifactType: 'hp2d_best_fold',
+486753-  benchmarkId: 'hp2d-standard-48mer',
+486754-  problemId: 'hp2d-standard-48mer',
+486755-  sequence: 'PPHPPHHPPHHPPPPPHHHHHHHHHHPPPPPPHHPPHHPPHPPHHHHH',
+486756-  sequenceLength: 48,
+486757-  candidateId: 'cand_1782371765506_5eolwv',
+486758-  candidateStatus: 'realized',
+486759-  proposalClass: 'local_open',
+486760-  openingType: 'local',
+486761-  sourcePointId: 'cand_1782371075362_wz0eh5',
+486762-  sourceType: 'direct',
+486763-  strongestScaleType: 'large',
+
+486750:BEST HP2D FOLD ARTIFACT {
+486751-  exportStatus: 'ok',
+486752-  artifactType: 'hp2d_best_fold',
+486753-  benchmarkId: 'hp2d-standard-48mer',
+486754-  problemId: 'hp2d-standard-48mer',
+486755-  sequence: 'PPHPPHHPPHHPPPPPHHHHHHHHHHPPPPPPHHPPHHPPHPPHHHHH',
+486756-  sequenceLength: 48,
+486757-  candidateId: 'cand_1782371765506_5eolwv',
+486758-  candidateStatus: 'realized',
+486759-  proposalClass: 'local_open',
+486760-  openingType: 'local',
+486761-  sourcePointId: 'cand_1782371075362_wz0eh5',
+486762-  sourceType: 'direct',
+486763-  strongestScaleType: 'large',
+486764-  primitiveScaleType: 'large',
+486765-  improvedAtCycle: 899,
+486766-  improvedAtPointCount: 11274,
+486767-  reportedEnergy: -23,
+486768-  reportedContacts: 23,
+486769-  validatedEnergy: -23,
+486770-  validatedContacts: 23,
+486771-  valid: true,
+486772-  violations: [],
+486773-  coordsLength: 48,
+486774-  coords: [
+486775-    {
+486776-      index: 0,
+486777-      residue: 'P',
+486778-      x: 7,
+486779-      y: 5
+486780-    },
+486781-    {
+486782-      index: 1,
+486783-      residue: 'P',
+486784-      x: 6,
+486785-      y: 5
+486786-    },
+486787-    {
+486788-      index: 2,
+486789-      residue: 'H',
+486790-      x: 5,
+486791-      y: 5
+486792-    },
+486793-    {
+486794-      index: 3,
+486795-      residue: 'P',
+486796-      x: 5,
+486797-      y: 6
+486798-    },
+486799-    {
+486800-      index: 4,
+486801-      residue: 'P',
+486802-      x: 4,
+486803-      y: 6
+486804-    },
+486805-    {
+486806-      index: 5,
+486807-      residue: 'H',
+486808-      x: 4,
+486809-      y: 5
+486810-    },
+486811-    {
+486812-      index: 6,
+486813-      residue: 'H',
+486814-      x: 3,
+486815-      y: 5
+486816-    },
+486817-    {
+486818-      index: 7,
+486819-      residue: 'P',
+486820-      x: 3,
+486821-      y: 6
+486822-    },
+486823-    {
+486824-      index: 8,
+486825-      residue: 'P',
+486826-      x: 2,
+486827-      y: 6
+486828-    },
+486829-    {
+486830-      index: 9,
+--
+487265:BEST HP2D FOLD ARTIFACT FILES {
+487266-  jsonPath: 'logs/batch-10x1000-v10-fold-artifact-autokill-20260625-081905/run-02-1000-v10-fold-artifact-20260625-084926/fold-artifacts/hp2d-hp2d-standard-48mer-minus-23-cand_1782371765506_5eolwv.json',
+487267-  svgPath: 'logs/batch-10x1000-v10-fold-artifact-autokill-20260625-081905/run-02-1000-v10-fold-artifact-20260625-084926/fold-artifacts/hp2d-hp2d-standard-48mer-minus-23-cand_1782371765506_5eolwv.svg',
+487268-  sha256: 'aab85dec8a4f117680323db399c71bd2bf6fc2807450cab74ecd96b77d404b75'
+487269-}
+487270-PROPOSALS {
+487271-  deepjump_open: {
+487272-    submitted: 1965,
+487273-    realized: 1955,
+487274-    accepted: 1955,
+487275-    rejected: 0,
+487276-    delta: 1955
+487277-  },
+487278-  jump_open: {
+487279-    submitted: 247,
+487280-    realized: 247,
+487281-    accepted: 247,
+487282-    rejected: 0,
+487283-    delta: 247
+487284-  },
+487285-  local_open: {
+487286-    submitted: 17470,
+487287-    realized: 17470,
+487288-    accepted: 10328,
+487289-    rejected: 7142,
+487290-    delta: 10328
+487291-  }
+487292-}
+487293-REJECTIONS {
+487294-  totalRejectedCount: 7142,
+487295-  mainReason: 'dedup_duplicate',
+487296-  mainReasonCount: 7142,
+487297-  byReason: {
+487298-    dedup_duplicate: 7142
+487299-  }
+487300-}
+487301-CENTER ADMISSION {
+487302-  submitted: 2212,
+487303-  admitted: 2202,
+487304-  rejected: 10,
+487305-  byOpeningType: {
+487306-    jump: {
+487307-      submitted: 247,
+487308-      admitted: 247,
+487309-      rejected: 0
+487310-    },
+487311-    deep_jump: {
+487312-      submitted: 1965,
+487313-      admitted: 1955,
+487314-      rejected: 10
+487315-    }
+487316-  },
+487317-  rejectionReasons: {
+487318-    exact_candidate_duplicate: 10
+487319-  }
+487320-}
+487321-CENTER SUMMARY {
+487322-  source: 'explicit',
+487323-  explorationCenterCount: 2202,
+487324-  probationaryCount: 1318,
+487325-  activeCount: 440,
+487326-  sterileCount: 216,
+487327-  retiredCount: 228,
+487328-  unknownStatusCount: 0,
+487329-  totalProbationUsed: 5330,
+487330-  totalProbationBudget: 10854,
+487331-  remainingProbationBudget: 5524,
+487332-  totalAcceptedChildren: 2823,
+487333-  totalDuplicateChildren: 2507,
+487334-  totalInvalidChildren: 0,
+487335-  totalOtherRejectedChildren: 0,
+487336-  centersWithAcceptedChildren: 839,
+487337-  centersWithCompletedProbation: 884,
+487338-  avgAcceptedChildrenPerCenter: 1.282016,
+487339-  avgDuplicateRate: 0.470356,
+487340-  bestCenterChildPrimaryValue: -22,
+487341-  budgetDiagnostics: {
+487342-    totalCenters: 2202,
+487343-    completedProbationCenters: 884,
+487344-    incompleteProbationCenters: 1318,
+487345-    completedWithAcceptedChildren: 839,

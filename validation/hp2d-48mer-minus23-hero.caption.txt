@@ -1,0 +1,6 @@
+HP 2D 48-mer folding result
+Energy -23 | HH contacts 23 | MEVENTA Creative Runtime v10
+Candidate: cand_1782371765506_5eolwv
+Canonical artifact hash: unknown
+JSON SHA256: ac08087d7145eb5ffcf5e7d9047c2f83e80a08fdca2c5769866dc6f7c6986579
+Independent coordinate validation: valid=true; violations=0; computed coordinate hash=d08c8098d633054f47662d550dc50011bb6f8766b3827f6eb1b313424d2e43c5

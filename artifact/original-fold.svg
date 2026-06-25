@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="378" viewBox="0 0 420 378">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="22" font-family="Arial, sans-serif" font-size="14" fill="#111">hp2d-standard-48mer | energy -23 | contacts 23 | cand_1782371765506_5eolwv</text>
+<line x1="252" y1="252" x2="210" y2="252" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="252" y1="252" x2="252" y2="210" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="210" y1="252" x2="210" y2="210" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="168" y1="252" x2="126" y2="252" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="168" y1="252" x2="168" y2="210" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="126" y1="252" x2="126" y2="210" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="84" y1="252" x2="84" y2="210" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="84" y1="168" x2="126" y2="168" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="84" y1="168" x2="84" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="126" y1="210" x2="168" y2="210" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="126" y1="168" x2="126" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="168" y1="168" x2="210" y2="168" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="168" y1="168" x2="168" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="210" y1="210" x2="252" y2="210" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="210" y1="168" x2="210" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="252" y1="168" x2="252" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="252" y1="84" x2="252" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="210" y1="84" x2="168" y2="84" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="210" y1="84" x2="210" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="168" y1="84" x2="168" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="126" y1="84" x2="84" y2="84" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="126" y1="84" x2="126" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="84" y1="84" x2="84" y2="126" stroke="#2f6fed" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+<line x1="336" y1="252" x2="294" y2="252" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="294" y1="252" x2="252" y2="252" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="252" y1="252" x2="252" y2="294" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="252" y1="294" x2="210" y2="294" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="294" x2="210" y2="252" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="252" x2="168" y2="252" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="168" y1="252" x2="168" y2="294" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="168" y1="294" x2="126" y2="294" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="126" y1="294" x2="126" y2="252" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="126" y1="252" x2="84" y2="252" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="252" x2="84" y2="294" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="294" x2="42" y2="294" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="42" y1="294" x2="42" y2="252" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="42" y1="252" x2="42" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="42" y1="210" x2="42" y2="168" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="42" y1="168" x2="84" y2="168" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="168" x2="84" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="210" x2="126" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="126" y1="210" x2="126" y2="168" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="126" y1="168" x2="168" y2="168" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="168" y1="168" x2="168" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="168" y1="210" x2="210" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="210" x2="210" y2="168" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="168" x2="252" y2="168" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="252" y1="168" x2="252" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="252" y1="210" x2="294" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="294" y1="210" x2="336" y2="210" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="336" y1="210" x2="336" y2="168" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="336" y1="168" x2="336" y2="126" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="336" y1="126" x2="336" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="336" y1="84" x2="294" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="294" y1="84" x2="252" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="252" y1="84" x2="210" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="84" x2="210" y2="42" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="42" x2="168" y2="42" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="168" y1="42" x2="168" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="168" y1="84" x2="126" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="126" y1="84" x2="126" y2="42" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="126" y1="42" x2="84" y2="42" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="42" x2="84" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="84" x2="42" y2="84" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="42" y1="84" x2="42" y2="126" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="42" y1="126" x2="84" y2="126" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="126" x2="126" y2="126" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="126" y1="126" x2="168" y2="126" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="168" y1="126" x2="210" y2="126" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="126" x2="252" y2="126" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="336" cy="252" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="336" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="336" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">0</text>
+<circle cx="294" cy="252" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="294" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="294" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">1</text>
+<circle cx="252" cy="252" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="252" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="252" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">2</text>
+<circle cx="252" cy="294" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="252" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="252" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">3</text>
+<circle cx="210" cy="294" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="210" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="210" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">4</text>
+<circle cx="210" cy="252" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="210" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="210" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">5</text>
+<circle cx="168" cy="252" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="168" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="168" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">6</text>
+<circle cx="168" cy="294" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="168" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="168" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">7</text>
+<circle cx="126" cy="294" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="126" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="126" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">8</text>
+<circle cx="126" cy="252" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="126" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="126" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">9</text>
+<circle cx="84" cy="252" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="84" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="84" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">10</text>
+<circle cx="84" cy="294" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="84" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="84" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">11</text>
+<circle cx="42" cy="294" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="42" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="42" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">12</text>
+<circle cx="42" cy="252" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="42" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="42" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">13</text>
+<circle cx="42" cy="210" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="42" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="42" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">14</text>
+<circle cx="42" cy="168" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="42" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="42" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">15</text>
+<circle cx="84" cy="168" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="84" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="84" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">16</text>
+<circle cx="84" cy="210" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="84" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="84" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">17</text>
+<circle cx="126" cy="210" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="126" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="126" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">18</text>
+<circle cx="126" cy="168" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="126" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="126" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">19</text>
+<circle cx="168" cy="168" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="168" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="168" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">20</text>
+<circle cx="168" cy="210" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="168" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="168" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">21</text>
+<circle cx="210" cy="210" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="210" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="210" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">22</text>
+<circle cx="210" cy="168" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="210" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="210" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">23</text>
+<circle cx="252" cy="168" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="252" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="252" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">24</text>
+<circle cx="252" cy="210" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="252" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="252" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">25</text>
+<circle cx="294" cy="210" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="294" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="294" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">26</text>
+<circle cx="336" cy="210" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="336" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="336" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">27</text>
+<circle cx="336" cy="168" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="336" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="336" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">28</text>
+<circle cx="336" cy="126" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="336" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="336" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">29</text>
+<circle cx="336" cy="84" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="336" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="336" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">30</text>
+<circle cx="294" cy="84" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="294" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="294" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">31</text>
+<circle cx="252" cy="84" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="252" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="252" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">32</text>
+<circle cx="210" cy="84" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="210" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="210" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">33</text>
+<circle cx="210" cy="42" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="210" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="210" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">34</text>
+<circle cx="168" cy="42" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="168" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="168" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">35</text>
+<circle cx="168" cy="84" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="168" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="168" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">36</text>
+<circle cx="126" cy="84" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="126" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="126" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">37</text>
+<circle cx="126" cy="42" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="126" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="126" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">38</text>
+<circle cx="84" cy="42" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="84" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="84" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">39</text>
+<circle cx="84" cy="84" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="84" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="84" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">40</text>
+<circle cx="42" cy="84" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="42" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="42" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">41</text>
+<circle cx="42" cy="126" r="15" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+<text x="42" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">P</text>
+<text x="42" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">42</text>
+<circle cx="84" cy="126" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="84" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="84" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">43</text>
+<circle cx="126" cy="126" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="126" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="126" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">44</text>
+<circle cx="168" cy="126" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="168" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="168" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">45</text>
+<circle cx="210" cy="126" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="210" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="210" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">46</text>
+<circle cx="252" cy="126" r="15" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="252" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">H</text>
+<text x="252" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">47</text>
+</svg>
